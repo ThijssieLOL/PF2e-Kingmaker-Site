@@ -22,7 +22,7 @@ A brief 1-2 sentence summary of what this country is, what it is known for, and 
 
 ## Location
 **Borders:** (What countries, regions, or geographical features border the country?)
-**Position:** (Where on the continent/world is it located?)
+**Position:** It is located on the continent of [[Odrith]]
 **Notable Locations:** (Important landmarks, regions, or natural features)
 
 ---
