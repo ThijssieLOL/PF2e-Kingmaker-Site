@@ -5,8 +5,8 @@ tags:
   - Golcosia
   - Kesnus
   - Odrith
-continent:
-country:
+continent: Odrith
+country: "[[Kesnus]]"
 status: Active
 ---
 
