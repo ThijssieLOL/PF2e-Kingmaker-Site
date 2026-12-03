@@ -31,7 +31,7 @@ aliases:
 - **Sacred Colours:** Silver
 
 ## Appearance
-- **Description:** A silver skinned and silver tongued automaton. It's exact proportions and size differ in various depiction though it is most commonly depicted as either a Human or Dwarf of average height. The signifying trait that all these differing depictions have in common is it's missing right eye, which in some cases is replaced by a sapphire gem. 
+- **Description:** A silver skinned and silver tongued automaton. It's exact proportions and size differ in various depiction though it is most commonly depicted as either a human or dwarf of average height. The signifying trait that all these differing depictions have in common is it's missing right eye, which in some cases is replaced by a sapphire gem. 
 
 ---
 
